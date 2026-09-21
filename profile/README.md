@@ -49,6 +49,7 @@ Cada jogo tem uma página na loja (🛒) e um guia de como jogar com simulador (
 | ![](https://img.shields.io/badge/-c8102e?style=flat-square) | **Union Arena** | Personagens de diferentes universos em um único TCG | [🛒 Loja](https://mypcards.com/unionarena) · [📘 Guia](https://mypcards.com/como-jogar/unionarena) |
 | ![](https://img.shields.io/badge/-1c1c1c?style=flat-square) | **Weiß Schwarz** | Personagens de animes e jogos em batalhas de cartas | [🛒 Loja](https://mypcards.com/weissschwarz) · [📘 Guia](https://mypcards.com/como-jogar/weissschwarz) |
 | ![](https://img.shields.io/badge/-4a5568?style=flat-square) | **Warlord: Saga of the Storm** | Exércitos em fileiras e combate no d20 | [🛒 Loja](https://mypcards.com/warlord) · [📘 Guia](https://mypcards.com/como-jogar/warlord) |
+| ![](https://img.shields.io/badge/-fcee0a?style=flat-square) | **Cyberpunk TCG** | Monte sua gangue e roube os Gigs do rival em Night City | [🛒 Loja](https://mypcards.com/cyberpunk) · [📘 Guia](https://mypcards.com/como-jogar/cyberpunk) |
 
 ### 🧩 + Produtos
 
