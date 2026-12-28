@@ -51,6 +51,7 @@ Cada jogo tem uma página na loja (🛒) e um guia de como jogar com simulador (
 | ![](https://img.shields.io/badge/-4a5568?style=flat-square) | **Warlord: Saga of the Storm** | Exércitos em fileiras e combate no d20 | [🛒 Loja](https://mypcards.com/warlord) · [📘 Guia](https://mypcards.com/como-jogar/warlord) |
 | ![](https://img.shields.io/badge/-fcee0a?style=flat-square) | **Cyberpunk TCG** | Monte sua gangue e roube os Gigs do rival em Night City | [🛒 Loja](https://mypcards.com/cyberpunk) · [📘 Guia](https://mypcards.com/como-jogar/cyberpunk) |
 | ![](https://img.shields.io/badge/-c9a96a?style=flat-square) | **Palworld** | Monte sua base com Pals e leve o rival a zero de vida | [🛒 Loja](https://mypcards.com/palworld) · [📘 Guia](https://mypcards.com/como-jogar/palworld) |
+| ![](https://img.shields.io/badge/-e4572e?style=flat-square) | **UniVersus** | Lute como um personagem e leve a vida do rival a zero | [🛒 Loja](https://mypcards.com/universus) · [📘 Guia](https://mypcards.com/como-jogar/universus) |
 
 ### 🧩 + Produtos
 
